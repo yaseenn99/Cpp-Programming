@@ -1,2 +1,2 @@
 # Cpp-Programming
-My C++ programs and college practicals
+My C++ programs and school practicals
